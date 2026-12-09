@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -36,7 +38,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/risk-map.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI + Cybersecurity Risk Map for Deal Teams","description":"Six places value leaks between the LOI and the exit, where each one hits hardest in the deal, and the question that catches it before you sign.","url":"https://petechpartners.com/risk-map.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI + Cybersecurity Risk Map for Deal Teams","description":"Six places value leaks between the LOI and the exit, where each one hits hardest in the deal, and the question that catches it before you sign.","url":"https://petechpartners.com/risk-map.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -371,9 +373,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -490,7 +492,7 @@ $nav_items = [
         </section>
         <section class="rm-cta" aria-labelledby="cta-h">
           <h2 id="cta-h">Want this run on one of your companies?</h2>
-          <p>We'll walk through the six risks for a single portfolio company or live deal and tell you which ones are worth your attention. No cost, and you keep the findings.</p>
+          <p>We'll walk through the six risks for a single portfolio company or live deal and tell you which ones are worth your attention. No cost, and you keep the findings. The questions to ask at each stage are in the <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist for Deal Teams</a>.</p>
           <a class="btn" href="schedule.php">Secure a Strategic Debrief</a>
         </section>
       </div>
@@ -500,12 +502,13 @@ $nav_items = [
     <footer style="margin-top:56px">
         <div class="footer-container">
             <div>
-                <a href="index.php" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
+                <a href="/" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
                 <p style="opacity: 0.8; margin-bottom: 20px;">Technology Alignment for Private Equity & M&A</p>
                 <p style="opacity: 0.6; font-size: 13px;">2125 Albany Post Rd Suite 106, Montrose NY 10548<br>Phone: 917-715-7100</p>
             </div>
             <div style="text-align: right;">
                 <div class="footer-links" style="margin-bottom: 20px;">
+                    <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a>
                     <a href="terms.php">Terms of Service</a>
                     <a href="privacy.php">Privacy Policy</a>
                     <a href="contact.php">Contact</a>

@@ -80,11 +80,13 @@ $logo_svg = "attached_assets/Home_1761834398568.png";
 
 // Navigation items
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -589,8 +591,8 @@ $nav_items = [
 <body>
     <header>
         <nav>
-            <a href="index.php" class="logo-container">
-                <img src="<?= htmlspecialchars($logo_svg) ?>" alt="PE Tech Partners Logo" class="logo">
+            <a href="/" class="logo-container">
+                <img src="<?= htmlspecialchars($logo_svg) ?>" width="256" height="256" alt="PE Tech Partners Logo" class="logo">
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
                     <div class="logo-subtitle">STRATEGIC SOLUTIONS FOR PE & M&A FIRMS</div>

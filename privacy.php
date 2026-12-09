@@ -1,12 +1,14 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
-    ['href' => 'schedule.php', 'text' => 'Storm the Data Room']
+    ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
 ?>
 <!DOCTYPE html>
@@ -215,9 +217,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -403,6 +405,7 @@ $nav_items = [
                 <p>&copy; 2025 PE Tech Partners. All rights reserved.</p>
             </div>
             <div class="footer-links">
+                <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a>
                 <a href="terms.php">Terms of Service</a>
                 <a href="privacy.php">Privacy Policy</a>
                 <a href="schedule.php">Contact Us</a>

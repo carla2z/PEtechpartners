@@ -7,6 +7,19 @@
   },
   "routes": [
     {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true
+    },
+    {
       "src": "/(assets|attached_assets|deal-scorecard)/(.*)",
       "dest": "/api/index.php",
       "headers": {

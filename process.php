@@ -4,11 +4,13 @@ $logo_svg = "attached_assets/Home_1761834398568.png";
 
 // Navigation items
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -185,6 +187,36 @@ $year = date('Y');
 
         .mobile-nav-drawer a:hover { color: #87CEEB; }
 
+
+        .crawlable {
+            background: #fff;
+            color: #1a1a1a;
+            padding: 48px 20px 32px;
+        }
+        .crawlable-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .crawlable h1 {
+            color: #0A2E50;
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .crawlable ul {
+            margin: 0 0 24px 1.2rem;
+        }
+        .crawlable li {
+            margin-bottom: 14px;
+        }
+        .crawlable p {
+            margin-bottom: 16px;
+        }
+        .crawlable a:not(.btn) {
+            color: #0A2E50;
+            font-weight: 600;
+        }
+
         /* Gamma Embed Container */
         .gamma-container {
             width: 100%;
@@ -310,12 +342,22 @@ $year = date('Y');
             }
         }
     </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://petechpartners.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Our Process", "item": "https://petechpartners.com/process.php"}
+      ]
+    }
+    </script>
 </head>
 <body>
     <header>
         <nav>
-            <a href="index.php" class="logo-container">
-                <img src="<?= htmlspecialchars($logo_svg) ?>" alt="PE Tech Partners Logo" class="logo">
+            <a href="/" class="logo-container">
+                <img src="<?= htmlspecialchars($logo_svg) ?>" width="256" height="256" alt="PE Tech Partners Logo" class="logo">
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
                     <div class="logo-subtitle">STRATEGIC SOLUTIONS FOR PE & M&A FIRMS</div>
@@ -342,6 +384,19 @@ $year = date('Y');
         <?php endforeach; ?>
     </div>
 
+    <section class="crawlable" aria-labelledby="process-heading">
+        <div class="crawlable-inner">
+            <h1 id="process-heading">Our Process</h1>
+            <ul>
+                <li><strong>01 Assess:</strong> Map the entire deal process—from origination to exit—to uncover where time and efficiency are lost across systems, workflows, and teams.</li>
+                <li><strong>02 Align:</strong> Integrate CRMs, data rooms, cap tables, and portfolio tools—automating CIMs, IC memos, diligence tracking, VDR downloads, and post-close reporting.</li>
+                <li><strong>03 Amplify:</strong> With real-time dashboards for pipeline, velocity, and portfolio health, the team gains speed, visibility, and a competitive edge—every step of the way.</li>
+            </ul>
+            <p><a href="schedule.php" class="btn btn-primary">Secure a Strategic Debrief</a></p>
+            <p><a href="assets/pe-tech-edge.pdf">Download the process overview (PDF)</a></p>
+        </div>
+    </section>
+
     <div class="gamma-container">
         <iframe src="https://the-pe-tech-edge-best-pr-48ztpod.gamma.site/" title="PE Tech Edge Process" allowfullscreen></iframe>
     </div>
@@ -355,6 +410,7 @@ $year = date('Y');
                 <p>&copy; <?php echo date('Y'); ?> PE Tech Partners. All rights reserved.</p>
             </div>
             <div style="text-align: right;">
+                <p style="margin-bottom: 8px;"><a href="cyber-diligence-checklist.php" style="color: #87CEEB; text-decoration: none;">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-bottom: 8px;"><a href="terms.php" style="color: #87CEEB; text-decoration: none;">Terms of Service</a></p>
                 <p style="margin-bottom: 8px;"><a href="privacy.php" style="color: #87CEEB; text-decoration: none;">Privacy Policy</a></p>
                 <p style="margin-bottom: 12px;"><a href="schedule.php" style="color: #87CEEB; text-decoration: none;">Contact Us</a></p>
@@ -365,7 +421,7 @@ $year = date('Y');
     </footer>
 
     <div class="slide-tab">
-        <a href="index.php#offer" class="slide-tab-button">BOOK NOW</a>
+        <a href="/#offer" class="slide-tab-button">BOOK NOW</a>
     </div>
 
     <script>

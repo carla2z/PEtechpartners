@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -23,7 +25,7 @@ $nav_items = [
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cyber Due Diligence Checklist - PE Tech Partners</title>
+    <title>Cyber Due Diligence Checklist for Private Equity Deal Teams | PE Tech Partners</title>
     <meta name="description" content="A plain-language checklist for deal teams: the questions to ask before, during and after a deal so technology and security issues show up early, not after close.">
     <link rel="canonical" href="https://petechpartners.com/cyber-diligence-checklist.php">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
@@ -31,12 +33,12 @@ $nav_items = [
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Cyber Due Diligence Checklist">
+    <meta property="og:title" content="Cyber Due Diligence Checklist for Private Equity Deal Teams | PE Tech Partners">
     <meta property="og:description" content="A plain-language checklist for deal teams: the questions to ask before, during and after a deal so technology and security issues show up early, not after close.">
     <meta property="og:url" content="https://petechpartners.com/cyber-diligence-checklist.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cyber Due Diligence Checklist","description":"A plain-language checklist for deal teams: the questions to ask before, during and after a deal so technology and security issues show up early, not after close.","url":"https://petechpartners.com/cyber-diligence-checklist.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cyber Due Diligence Checklist","description":"A plain-language checklist for deal teams: the questions to ask before, during and after a deal so technology and security issues show up early, not after close.","url":"https://petechpartners.com/cyber-diligence-checklist.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -373,9 +375,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -459,7 +461,7 @@ $nav_items = [
         </section>
         <section class="ck-cta" aria-labelledby="ck-cta-h">
           <h2 id="ck-cta-h">Want a second set of eyes on a live deal?</h2>
-          <p>We'll go through this checklist with you for one portfolio company or target and point out the gaps that matter. No cost, and you keep the findings. You can also see where each risk hits hardest on our <a class="ck-link" href="risk-map.php">Deal Team Risk Map</a>.</p>
+          <p>We'll go through this checklist with you for one portfolio company or target and point out the gaps that matter. No cost, and you keep the findings. You can also see where each risk hits hardest on our <a class="ck-link" href="risk-map.php">Deal Team Risk Map</a>. For how a payment change can slip through email, see <a class="ck-link" href="bec-case-study.php">How a Deal Wire Goes Missing (Business Email Compromise)</a>.</p>
           <a class="btn" href="schedule.php">Secure a Strategic Debrief</a>
         </section>
       </div>
@@ -469,12 +471,13 @@ $nav_items = [
     <footer style="margin-top:56px">
         <div class="footer-container">
             <div>
-                <a href="index.php" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
+                <a href="/" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
                 <p style="opacity: 0.8; margin-bottom: 20px;">Technology Alignment for Private Equity & M&A</p>
                 <p style="opacity: 0.6; font-size: 13px;">2125 Albany Post Rd Suite 106, Montrose NY 10548<br>Phone: 917-715-7100</p>
             </div>
             <div style="text-align: right;">
                 <div class="footer-links" style="margin-bottom: 20px;">
+                    <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a>
                     <a href="terms.php">Terms of Service</a>
                     <a href="privacy.php">Privacy Policy</a>
                     <a href="contact.php">Contact</a>

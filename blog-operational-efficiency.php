@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -36,7 +38,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/blog-operational-efficiency.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Your Firm's 'Quick Question' Habit: Quietly Eroding Judgment","description":"Those 'quick questions' aren't two-minute interruptions—they're a systemic failure costing PE firms millions in lost focus and degraded decision quality.","url":"https://petechpartners.com/blog-operational-efficiency.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Your Firm's 'Quick Question' Habit: Quietly Eroding Judgment","description":"Those 'quick questions' aren't two-minute interruptions—they're a systemic failure costing PE firms millions in lost focus and degraded decision quality.","url":"https://petechpartners.com/blog-operational-efficiency.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -341,9 +343,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -455,12 +457,13 @@ $nav_items = [
     <footer>
         <div class="footer-container">
             <div>
-                <a href="index.php" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
+                <a href="/" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
                 <p style="opacity: 0.8; margin-bottom: 20px;">Technology Alignment for Private Equity & M&A</p>
                 <p style="opacity: 0.6; font-size: 13px;">2125 Albany Post Rd Suite 106, Montrose NY 10548<br>Phone: 917-715-7100</p>
             </div>
             <div style="text-align: right;">
                 <div class="footer-links" style="margin-bottom: 20px;">
+                    <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a>
                     <a href="terms.php">Terms of Service</a>
                     <a href="privacy.php">Privacy Policy</a>
                     <a href="contact.php">Contact</a>

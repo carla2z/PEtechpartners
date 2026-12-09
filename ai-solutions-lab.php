@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AI Solutions Lab | PE Tech Partners</title>
+  <title>AI Solutions Lab: AI Applications for Deal Teams | PE Tech Partners</title>
   <meta name="description" content="Explore practical AI applications for deal intake, diligence evidence review, and post-acquisition planning.">
   <link rel="canonical" href="https://petechpartners.com/ai-solutions-lab.php">
-  <meta property="og:title" content="AI Solutions Lab | PE Tech Partners">
+  <meta property="og:title" content="AI Solutions Lab: AI Applications for Deal Teams | PE Tech Partners">
   <meta property="og:description" content="Choose a familiar workflow problem and explore a practical, fictional AI application result.">
   <meta property="og:url" content="https://petechpartners.com/ai-solutions-lab.php">
   <meta property="og:type" content="website">
@@ -29,7 +29,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="PE Tech Partners home"><span class="brand-mark">PE</span><span><b>PE TECH PARTNERS</b><small>AI APPLICATIONS FOR DEAL TEAMS</small></span></a>
-    <nav aria-label="Primary navigation"><a href="#lab">Solutions Lab</a><a href="#how">How it works</a><a class="nav-cta" href="#contact">Build this for your firm</a></nav>
+    <nav aria-label="Primary navigation"><a href="ai-consulting-private-equity-ma-advisors-northeast.php">AI Consulting</a><a href="ai-solutions-lab.php">AI Solutions Lab</a><a href="#lab">Solutions Lab</a><a href="#how">How it works</a><a class="nav-cta" href="#contact">Build this for your firm</a></nav>
   </header>
 
   <main>

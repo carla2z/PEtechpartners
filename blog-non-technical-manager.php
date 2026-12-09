@@ -1,13 +1,15 @@
 <?php
 $nav_items = [
     
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
-    ['href' => 'schedule.php', 'text' => 'Storm the Data Room']
+    ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
 ?>
 <!DOCTYPE html>
@@ -37,7 +39,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/blog-non-technical-manager.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The $2M Mistake: Why Non-Technical IT Managers Are Costing Your Firm More Than You Think","description":"When an office manager doubles as your IT lead, you're not saving money—you're building technical debt. The $2M cost of non-technical IT management at PE firms.","url":"https://petechpartners.com/blog-non-technical-manager.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The $2M Mistake: Why Non-Technical IT Managers Are Costing Your Firm More Than You Think","description":"When an office manager doubles as your IT lead, you're not saving money—you're building technical debt. The $2M cost of non-technical IT management at PE firms.","url":"https://petechpartners.com/blog-non-technical-manager.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -329,9 +331,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -516,7 +518,7 @@ $nav_items = [
         <div class="container">
             <h2>Don't Let Hidden Tech Debt Derail Your Next Deal</h2>
             <p>Our 30-minute technology alignment assessment identifies the risks that non-technical management misses—before they cost you millions.</p>
-            <a href="index.php#offer" class="btn btn-primary">Schedule Your Assessment</a>
+            <a href="/#offer" class="btn btn-primary">Schedule Your Assessment</a>
         </div>
     </div>
 

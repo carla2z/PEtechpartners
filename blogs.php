@@ -12,7 +12,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog - PE Tech Partners</title>
+    <title>PE &amp; M&amp;A Technology Blog: AI, Diligence, Cyber Risk | PE Tech Partners</title>
     <meta name="description" content="Practical articles for PE and M&A teams on reducing costs, improving EBITDA, and protecting business value.">
     <link rel="canonical" href="https://petechpartners.com/blogs.php">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Blog - PE Tech Partners">
+    <meta property="og:title" content="PE &amp; M&amp;A Technology Blog: AI, Diligence, Cyber Risk | PE Tech Partners">
     <meta property="og:description" content="Practical articles for PE and M&A teams on reducing costs, improving EBITDA, and protecting business value.">
     <meta property="og:url" content="https://petechpartners.com/blogs.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
@@ -376,9 +376,9 @@
 <body class="blog-index">
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -391,11 +391,13 @@
                 <span></span>
             </button>
             <nav id="nav">
-                <a href="index.php#problems">Challenges</a>
-                <a href="index.php#solutions">Solutions</a>
+                <a href="/#problems">Challenges</a>
+                <a href="/#solutions">Solutions</a>
+                <a href="ai-consulting-private-equity-ma-advisors-northeast.php">AI Consulting</a>
                 <a href="process.php">Our Process</a>
                 <a href="blogs.php">Blog</a>
                 <a href="tools.php">Free Tools</a>
+                <a href="ai-solutions-lab.php">AI Solutions Lab</a>
                 <a href="testimonials.php">Testimonials</a>
                 <a href="schedule.php">Secure a Strategic Debrief</a>
             </nav>
@@ -493,6 +495,8 @@
                 <a class="topic-pill" href="tools.php">Free Calculators</a>
             </div>
 
+            <p>Due diligence and assessment: <a href="blog-tech-assessment.php">Technology Alignment Assessment: Our TAA Framework</a> and <a href="/blog/how-to-choose-an-effective-it-assessment-method-for-pe-and-ma-firms.html">How to Choose an Effective IT Assessment Method for PE and M&amp;A Firms</a>.</p>
+
             <div class="featured-insight">
                 <div class="featured-media" aria-hidden="true">
                     <div class="featured-metric-card">
@@ -531,7 +535,7 @@
                 </div>
 
                 <div class="blog-card">
-                    <div class="blog-image"><img src="attached_assets/calendar-phishing-header.png" alt="Calendar phishing warning and a suspicious subscription renewal invitation" loading="lazy" style="object-fit:contain"></div>
+                    <div class="blog-image"><img src="attached_assets/calendar-phishing-header.webp" alt="Calendar phishing warning and a suspicious subscription renewal invitation" loading="lazy" style="object-fit:contain" width="1600" height="893"></div>
                     <div class="blog-content"><div class="blog-meta"><span class="blog-category">Cybersecurity</span><span>•</span><span>5 min read</span></div>
                     <h3>Your Next Deal Risk Might Already Be on Your Calendar</h3><p class="blog-excerpt">A fake calendar invitation can expose confidential deal information and disrupt a live transaction. Here is what PE and M&amp;A teams should check.</p>
                     <a href="blog-calendar-phishing.php" class="read-more">Read More →</a></div>
@@ -540,7 +544,7 @@
 
                 <div class="blog-card">
                     <div class="blog-image">
-                        <img src="attached_assets/ai-deal-team-blind-spots-hero.png" alt="Deal professionals checking AI-generated sourcing research against source records" loading="lazy">
+                        <img src="attached_assets/ai-deal-team-blind-spots-hero.webp" alt="Deal professionals checking AI-generated sourcing research against source records" loading="lazy" width="1600" height="900">
                     </div>
                     <div class="blog-content">
                         <div class="blog-meta">
@@ -556,7 +560,7 @@
 
                 <div class="blog-card">
                     <div class="blog-image">
-                        <img src="attached_assets/spv-paper-trail.png" alt="SPV ownership documents with a broken paper trail" loading="lazy">
+                        <img src="attached_assets/spv-paper-trail.webp" alt="SPV ownership documents with a broken paper trail" loading="lazy" width="1536" height="1024">
                     </div>
                     <div class="blog-content">
                         <div class="blog-meta">
@@ -810,6 +814,36 @@
                     </div>
                 </div>
             </div>
+
+            <div class="section-heading" style="margin-top: 56px;">
+                <div>
+                    <span class="eyebrow">Deal Team Resources</span>
+                    <h2>Checklists and scenarios for live deals.</h2>
+                </div>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span class="blog-category">Deal Team Resources</span></div>
+                        <h3><a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist for Deal Teams</a></h3>
+                        <a href="cyber-diligence-checklist.php" class="read-more">Open the checklist →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span class="blog-category">Deal Team Resources</span></div>
+                        <h3><a href="risk-map.php">AI + Cybersecurity Risk Map for Deal Teams</a></h3>
+                        <a href="risk-map.php" class="read-more">Open the risk map →</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span class="blog-category">Deal Team Resources</span></div>
+                        <h3><a href="bec-case-study.php">How a Deal Wire Goes Missing (Business Email Compromise)</a></h3>
+                        <a href="bec-case-study.php" class="read-more">Read the scenario →</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -831,6 +865,7 @@
                 <p>&copy; <?php echo date('Y'); ?> PE Tech Partners. All rights reserved.</p>
             </div>
             <div style="text-align: right;">
+                <p style="margin-bottom: 8px;"><a href="cyber-diligence-checklist.php" style="color: #87CEEB; text-decoration: none;">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-bottom: 8px;"><a href="terms.php" style="color: #87CEEB; text-decoration: none;">Terms of Service</a></p>
                 <p style="margin-bottom: 8px;"><a href="privacy.php" style="color: #87CEEB; text-decoration: none;">Privacy Policy</a></p>
                 <p><a href="schedule.php" style="color: #87CEEB; text-decoration: none;">Contact Us</a></p>

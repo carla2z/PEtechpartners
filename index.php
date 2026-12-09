@@ -190,10 +190,13 @@ $faqs = [
     <!-- Performance hints -->
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <!-- Structured data -->
+    <?php require __DIR__ . '/includes/organization-schema.php'; ?>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
+      "@id": "https://petechpartners.com/#localbusiness",
+      "parentOrganization": {"@id": "https://petechpartners.com/#organization"},
       "name": "PE Tech Partners",
       "url": "https://petechpartners.com/",
       "image": "https://petechpartners.com/attached_assets/Home_1761834398568.png",
@@ -207,8 +210,7 @@ $faqs = [
         "postalCode": "10548",
         "addressCountry": "US"
       },
-      "areaServed": ["New York City", "Westchester County", "Connecticut", "New Jersey"],
-      "priceRange": "$$$"
+      "areaServed": ["New York City", "Westchester County", "Connecticut", "New Jersey"]
     }
     </script>
     <script type="application/ld+json">
@@ -1674,7 +1676,7 @@ $faqs = [
         <div class="container">
             <a href="#home" class="nav-logo">
                 <div class="nav-logo-icon">
-                    <img src="<?php echo $logo_svg; ?>" alt="<?php echo htmlspecialchars($company_name); ?>">
+                    <img src="<?php echo $logo_svg; ?>" width="256" height="256" alt="<?php echo htmlspecialchars($company_name); ?>">
                 </div>
                 <span class="nav-logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -1696,7 +1698,7 @@ $faqs = [
         <div class="container">
             <div class="logo">
                 <div class="logo-icon-wrapper">
-                    <img src="<?php echo $logo_svg; ?>" alt="<?php echo htmlspecialchars($company_name); ?> Logo">
+                    <img src="<?php echo $logo_svg; ?>" width="256" height="256" alt="<?php echo htmlspecialchars($company_name); ?> Logo">
                 </div>
             </div>
             <h1>Close More Deals with Tech That Actually Works</h1>
@@ -1748,7 +1750,7 @@ $faqs = [
                 <p><strong>Time to join them.</strong></p>
             </div>
             <div class="image-section-image">
-                <img src="attached_assets/image_1761591065504.png" alt="Team collaborating in office" loading="lazy" width="1024" height="1024">
+                <img src="attached_assets/image_1761591065504.webp" alt="Team collaborating in office" loading="lazy" width="1024" height="1024">
             </div>
         </div>
     </section>
@@ -1767,7 +1769,7 @@ $faqs = [
                 </ul>
             </div>
             <div class="image-section-image">
-                <img src="attached_assets/image_1761590822944.png" alt="Technology and data security" loading="lazy" width="864" height="1152">
+                <img src="attached_assets/image_1761590822944.webp" alt="Technology and data security" loading="lazy" width="864" height="1152">
             </div>
         </div>
     </section>
@@ -1812,7 +1814,7 @@ $faqs = [
     <section class="image-section urgency">
         <div class="image-section-content">
             <div class="image-section-image">
-                <img src="attached_assets/image_1761590928600.png" alt="Dystopian office environment - frustrated workers" loading="lazy" width="1408" height="768">
+                <img src="attached_assets/image_1761590928600.webp" alt="Dystopian office environment - frustrated workers" loading="lazy" width="1408" height="768">
             </div>
             <div class="image-section-text">
                 <h2>But If You Wait...</h2>
@@ -1853,7 +1855,7 @@ $faqs = [
         <div class="container">
             <div class="cta-grid">
                 <div class="animate-on-scroll scale-in">
-                    <img class="cta-image" src="attached_assets/image_1761591065504.png" alt="Team collaboration" loading="lazy" width="1024" height="1024">
+                    <img class="cta-image" src="attached_assets/image_1761591065504.webp" alt="Team collaboration" loading="lazy" width="1024" height="1024">
                 </div>
                 <div>
                     <h2 style="color: #0A2E50; font-size: 32px; margin-bottom: 24px;">Ready to Make Your Tech a Weapon?</h2>
@@ -1910,12 +1912,12 @@ $faqs = [
                 <p style="margin-bottom: 12px; font-size: 14px; opacity: 0.85;">Technology alignment for private equity &amp; M&amp;A firms. Serving NYC, Westchester, CT &amp; NJ.</p>
                 <p style="margin-bottom: 8px;">2125 Albany Post Rd Suite 106<br>Montrose, NY 10548</p>
                 <p style="margin-bottom: 8px;">Phone: <a href="tel:+19177157100" style="color: #87CEEB; text-decoration: none;">917-715-7100</a></p>
-                <p style="margin-bottom: 12px;"><a href="https://www.linkedin.com/company/pe-tech-partners" style="color: #87CEEB; text-decoration: none;" rel="noopener">LinkedIn</a></p>
                 <p>&copy; <?php echo $year; ?> <?php echo htmlspecialchars($company_name); ?>. All rights reserved.</p>
             </div>
             <div>
                 <p style="margin-bottom: 8px;"><strong>Resources</strong></p>
                 <p style="margin-bottom: 8px;"><a href="blogs.php" style="color: #87CEEB; text-decoration: none;">Blog</a></p>
+                <p style="margin-bottom: 8px;"><a href="cyber-diligence-checklist.php" style="color: #87CEEB; text-decoration: none;">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-bottom: 8px;"><a href="tools.php" style="color: #87CEEB; text-decoration: none;">Free Tools</a></p>
                 <p style="margin-bottom: 8px;"><a href="calculator.php" style="color: #87CEEB; text-decoration: none;">Software Waste Calculator</a></p>
                 <p style="margin-bottom: 8px;"><a href="testimonials.php" style="color: #87CEEB; text-decoration: none;">Testimonials</a></p>

@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -24,9 +26,9 @@ $nav_items = [
 <meta property="og:title" content="Your Next Deal Risk Might Already Be on Your Calendar">
 <meta property="og:description" content="How calendar phishing can expose confidential deal information, disrupt diligence, and create risk for private equity firms and M&amp;A advisors.">
 <meta property="og:url" content="https://petechpartners.com/blog-calendar-phishing.php">
-<meta property="og:image" content="https://petechpartners.com/attached_assets/calendar-phishing-header.png">
+<meta property="og:image" content="https://petechpartners.com/attached_assets/calendar-phishing-header.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your Next Deal Risk Might Already Be on Your Calendar", "description": "How calendar phishing can expose confidential deal information, disrupt diligence, and create risk for private equity firms and M&A advisors.", "datePublished": "2026-11-06", "dateModified": "2026-11-06", "url": "https://petechpartners.com/blog-calendar-phishing.php", "image": "https://petechpartners.com/attached_assets/calendar-phishing-header.png", "author": {"@type": "Person", "name": "Carl de Prado"}, "publisher": {"@type": "Organization", "name": "PE Tech Partners", "url": "https://petechpartners.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your Next Deal Risk Might Already Be on Your Calendar", "description": "How calendar phishing can expose confidential deal information, disrupt diligence, and create risk for private equity firms and M&A advisors.", "datePublished": "2026-11-06", "dateModified": "2026-11-06", "url": "https://petechpartners.com/blog-calendar-phishing.php", "image": "https://petechpartners.com/attached_assets/calendar-phishing-header.webp", "author": {"@id": "https://petechpartners.com/#carl-de-prado"}, "publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/blog-enhancements.css">
 <style>
@@ -38,10 +40,10 @@ $nav_items = [
 </style>
 </head>
 <body>
-<header><div class="nav-container"><a href="index.php" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><button class="menu-toggle" type="button" aria-controls="article-nav" aria-expanded="false">Menu</button><nav id="article-nav"><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
+<header><div class="nav-container"><a href="/" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><button class="menu-toggle" type="button" aria-controls="article-nav" aria-expanded="false">Menu</button><nav id="article-nav"><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
 <section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">Cybersecurity</span><span>November 6, 2026</span><span>5 min read</span></div><h1>Your Next Deal Risk Might Already Be on Your Calendar</h1><p>Deal Stack Brief | PE Tech Partners · By Carl de Prado</p><p class="article-intro">
           <strong>What does a suspicious calendar invitation have to do with protecting a multimillion-dollar transaction? Potentially more than you think.</strong>
-        </p><img class="hero-image" src="attached_assets/calendar-phishing-header.png" width="1679" height="937" alt="Your Next Phishing Attack Might Already Be on Your Calendar: laptop displaying a suspicious subscription renewal invitation"></div></section>
+        </p><img class="hero-image" src="attached_assets/calendar-phishing-header.webp" width="1600" height="893" alt="Your Next Phishing Attack Might Already Be on Your Calendar: laptop displaying a suspicious subscription renewal invitation"></div></section>
 <main class="article-content"><div class="container"><article aria-label="Calendar phishing and deal risk">
 <p>
           If you're running a private equity firm, boutique investment bank, or M&amp;A advisory practice, your team lives in Outlook, Microsoft 365, Google Workspace, and virtual data rooms. Calendars are packed with management presentations, diligence calls, investor meetings, and closing deadlines. Everyone is moving quickly because, in this business, time really is money. But here's something worth thinking about: <strong>What happens when something as ordinary as a calendar invitation becomes the entry point for a cyberattack?</strong> A recent article in <em>The Guardian</em> highlights how criminals are using fake meeting invitations, subscription renewals, and payment notices to trick people into clicking malicious links. Some invitations can appear on calendars without the recipient deliberately accepting them. That's a problem when your team is managing multiple transactions and doesn't have time to investigate every unexpected meeting request.
@@ -57,7 +59,7 @@ $nav_items = [
         </p>
 <p>
           Here's my takeaway. <strong>You spend weeks evaluating the financial, operational, and legal risks of a potential acquisition. But how much attention are you paying to the technology risks inside your own deal process?</strong> A calendar phishing attack might seem like a minor IT issue until it affects a live transaction. Criminals don't need to understand EBITDA multiples or purchase agreements to cause serious problems for an M&amp;A firm. They just need one person to click the wrong link. At PE Tech Partners, we focus on identifying technology, cybersecurity, and AI risks before they become business problems. Because protecting a transaction isn't simply about keeping hackers out. It's about protecting confidential information, preserving trust, and keeping deals moving. <strong>The best time to discover a weakness in your deal process is before someone exploits it, not during exclusivity.</strong>
-        </p></article>
+        </p><p>A related scenario, a deal payment redirected through email, is in <a href="bec-case-study.php">How a Deal Wire Goes Missing (Business Email Compromise)</a>.</p></article>
 <aside class="source-note"><strong>Source:</strong> Inspired by reporting in <em>The Guardian</em>, October 11, 2026, on calendar phishing scams targeting users of Google, Microsoft, and PayPal. <a href="https://www.theguardian.com/money/2026/oct/11/calendar-phishing-scam-meeting-renewal-google-microsoft-paypal" target="_blank" rel="noopener">Read the original Guardian article</a>.</aside></div></main>
 <section class="cta-section"><div class="container"><h2>One question worth asking your deal team</h2><p>If an analyst's Microsoft 365 account were compromised tomorrow, could you determine what confidential deal information was exposed and contain the incident without bringing diligence to a halt?</p><p>If you're not sure, that's a conversation worth having.</p><p>PE Tech Partners helps private equity firms and M&amp;A advisors identify technology friction, cybersecurity exposure, and AI-related risks before they affect transactions.</p><a href="https://booking.a2zbusinessit.com/" class="btn btn-primary">Schedule a conversation</a><a href="blogs.php" class="btn btn-secondary">Back to Blog</a></div></section>
 <footer><div class="container"><p>Powered by PE Tech Partners — Technology integration specialists for private equity firms seeking operational excellence</p></div></footer>

@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -24,9 +26,9 @@ $nav_items = [
 <meta property="og:title" content="Does the SPV Own the Shares? A Simple Due Diligence Check">
 <meta property="og:description" content="A plain-English check for the paper trail behind a private-company investment.">
 <meta property="og:url" content="https://petechpartners.com/blog-spv-due-diligence.php">
-<meta property="og:image" content="https://petechpartners.com/attached_assets/spv-paper-trail.png">
+<meta property="og:image" content="https://petechpartners.com/attached_assets/spv-paper-trail.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Does the SPV Own the Shares? A Simple Due Diligence Check","description":"A plain-English SPV due diligence guide for M&A and private equity teams.","url":"https://petechpartners.com/blog-spv-due-diligence.php","image":"https://petechpartners.com/attached_assets/spv-paper-trail.png","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Does the SPV Own the Shares? A Simple Due Diligence Check","description":"A plain-English SPV due diligence guide for M&A and private equity teams.","url":"https://petechpartners.com/blog-spv-due-diligence.php","image":"https://petechpartners.com/attached_assets/spv-paper-trail.webp","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/blog-enhancements.css">
 <style>
@@ -34,8 +36,8 @@ $nav_items = [
 </style>
 </head>
 <body>
-<header><div class="nav-container"><a href="index.php" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><nav><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
-<section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">Due Diligence</span><span>•</span><span>7 min read</span></div><h1>Does the SPV Own the Shares? A Simple Due Diligence Check</h1><p class="article-intro">A plain-English check for the paper trail behind a private-company investment—before the LOI is signed or the money is sent.</p><img class="hero-image" src="attached_assets/spv-paper-trail.png" alt="Investment documents separated by a torn gap between an SPV operating agreement and a private-company cap table"></div></section>
+<header><div class="nav-container"><a href="/" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><nav><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
+<section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">Due Diligence</span><span>•</span><span>7 min read</span></div><h1>Does the SPV Own the Shares? A Simple Due Diligence Check</h1><p class="article-intro">A plain-English check for the paper trail behind a private-company investment—before the LOI is signed or the money is sent.</p><img class="hero-image" src="attached_assets/spv-paper-trail.webp" alt="Investment documents separated by a torn gap between an SPV operating agreement and a private-company cap table" width="1536" height="1024"></div></section>
 <section class="article-content"><div class="container">
 <p>An investor puts money into a special purpose vehicle, or <strong>SPV</strong>. The SPV says it owns shares in a private company.</p><p><strong>But does it?</strong></p><p>Think of the deal as a chain:</p><div class="chain" aria-label="Investor to SPV to private company shares"><span>Investor</span><b>→</b><span>SPV</span><b>→</b><span>Private company shares</span></div><p>If one link is missing, the investor may not own the investment they think they bought.</p><div class="highlight-box"><strong>One basic SPV due diligence question:</strong> Can the SPV show clear records that connect the investor's money to the private company shares?</div>
 <h2>Why SPV Ownership Records Matter</h2><p>An SPV is a legal entity created for one specific deal or investment. It lets several investors pool money to buy an asset, such as shares in a private company.</p><p>The structure only works if the paperwork connects from start to finish. The review should compare:</p><ul><li>The subscription agreement showing what the investor bought</li><li>The SPV operating agreement explaining the investor's rights</li><li>Purchase and transfer records showing how the SPV acquired the shares</li><li>The company's cap table or another reliable ownership record</li></ul><div class="plain-box"><small>Plain English</small><p>A <strong>cap table</strong> is simply a list of who owns part of a company.</p></div><p>One document by itself is not enough. The names, dates, share counts, rights, and movement of money should agree across the full chain.</p>

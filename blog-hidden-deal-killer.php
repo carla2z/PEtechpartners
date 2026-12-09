@@ -5,11 +5,13 @@ $logo_svg = "attached_assets/Home_1761834398568.png";
 // Navigation items
 $nav_items = [
     
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -50,7 +52,7 @@ $nav_items = [
     <meta name="twitter:title" content="The Hidden Deal Killer: Automation for Private Equity Firms">
     <meta name="twitter:description" content="See how automation for private equity firms eliminates deal killers and accelerates M&A. What smart PE firms do differently.">
     <meta name="twitter:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Hidden Deal Killer: Automation for Private Equity Firms","description":"See how automation for private equity firms eliminates deal killers and accelerates M&A. What smart PE firms do differently.","url":"https://petechpartners.com/blog-hidden-deal-killer.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Hidden Deal Killer: Automation for Private Equity Firms","description":"See how automation for private equity firms eliminates deal killers and accelerates M&A. What smart PE firms do differently.","url":"https://petechpartners.com/blog-hidden-deal-killer.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     
     <style>
         * {
@@ -145,6 +147,36 @@ $nav_items = [
 
         .nav-links a:hover {
             color: #87CEEB;
+        }
+
+
+        .crawlable {
+            background: #fff;
+            color: #1a1a1a;
+            padding: 48px 20px 32px;
+        }
+        .crawlable-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .crawlable h1 {
+            color: #0A2E50;
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .crawlable ul {
+            margin: 0 0 24px 1.2rem;
+        }
+        .crawlable li {
+            margin-bottom: 14px;
+        }
+        .crawlable p {
+            margin-bottom: 16px;
+        }
+        .crawlable a:not(.btn) {
+            color: #0A2E50;
+            font-weight: 600;
         }
 
         /* Gamma Embed Container */
@@ -274,12 +306,23 @@ $nav_items = [
         }
     </style>
     <link rel="stylesheet" href="assets/blog-enhancements.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://petechpartners.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://petechpartners.com/blogs.php"},
+        {"@type": "ListItem", "position": 3, "name": "The Hidden Deal Killer: Automation for Private Equity Firms", "item": "https://petechpartners.com/blog-hidden-deal-killer.php"}
+      ]
+    }
+    </script>
 </head>
 <body>
     <header>
         <nav>
-            <a href="index.php" class="logo-container">
-                <img src="<?= htmlspecialchars($logo_svg) ?>" alt="PE Tech Partners Logo" class="logo">
+            <a href="/" class="logo-container">
+                <img src="<?= htmlspecialchars($logo_svg) ?>" width="256" height="256" alt="PE Tech Partners Logo" class="logo">
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
                     <div class="logo-subtitle">STRATEGIC SOLUTIONS FOR PE & M&A FIRMS</div>
@@ -296,6 +339,13 @@ $nav_items = [
             </ul>
         </nav>
     </header>
+
+    <section class="crawlable" aria-labelledby="killer-heading">
+        <div class="crawlable-inner">
+            <h1 id="killer-heading">The Hidden Deal Killer: Automation for Private Equity Firms</h1>
+            <p>See how automation for private equity firms eliminates deal killers and accelerates M&amp;A. What smart PE firms do differently.</p>
+        </div>
+    </section>
 
     <div class="gamma-container">
         <iframe src="https://the-hidden-deal-killer-h-nvk490l.gamma.site/" title="Automation for Private Equity Firms: The Hidden Deal Killer" allowfullscreen></iframe>

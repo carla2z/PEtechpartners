@@ -2,12 +2,13 @@
 $logo_src = 'attached_assets/Home_1761834398568.png';
 $year = date('Y');
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
     ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief'],
 ];
 
@@ -127,7 +128,7 @@ $video_schema = [
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
-    <meta name="description" content="AI consulting for private equity and M&A advisory firms in New York, Connecticut, Boston, New Jersey, Philadelphia, and the Northeast. Practical AI for diligence, CIM review, VDR workflows, IC memos, and portfolio reporting.">
+    <meta name="description" content="AI consulting for private equity and M&A advisory firms in the Northeast. Practical AI for diligence, CIM review, VDR workflows, and IC memos.">
     <link rel="canonical" href="https://petechpartners.com/ai-consulting-private-equity-ma-advisors-northeast.php">
     <meta property="og:title" content="AI Consulting for PE &amp; M&amp;A Advisory Firms in the Northeast">
     <meta property="og:description" content="Practical AI consulting for private equity and M&A advisory teams across the Northeast. Build faster deal workflows without adding operational risk.">
@@ -989,8 +990,8 @@ $video_schema = [
 <body>
     <header class="site-header">
         <div class="container nav">
-            <a href="index.php" class="logo" aria-label="PE Tech Partners home">
-                <img src="<?= htmlspecialchars($logo_src) ?>" alt="PE Tech Partners">
+            <a href="/" class="logo" aria-label="PE Tech Partners home">
+                <img src="<?= htmlspecialchars($logo_src) ?>" width="256" height="256" alt="PE Tech Partners">
                 <div>
                     <span><span class="pe">PE</span> TECH PARTNERS</span>
                     <small>Strategic solutions for PE &amp; M&amp;A firms</small>
@@ -1282,6 +1283,7 @@ $video_schema = [
                 <p><a href="blogs.php">Insights</a></p>
                 <p style="margin-top: 8px;"><a href="tools.php">Free AI Estimator</a></p>
                 <p style="margin-top: 8px;"><a href="privacy.php">Privacy Policy</a></p>
+                <p style="margin-top: 8px;"><a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-top: 8px;"><a href="terms.php">Terms of Service</a></p>
             </div>
         </div>
