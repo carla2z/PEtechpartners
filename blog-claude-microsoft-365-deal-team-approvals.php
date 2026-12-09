@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -29,7 +31,7 @@ $nav_items = [
 <meta name="twitter:image" content="https://petechpartners.com/attached_assets/claude-microsoft-365-actions.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Before Claude Sends Your Next Deal Email, Decide Who Approves It", "description": "Claude’s Microsoft 365 approval changes call for a clear decision from PE and M&A firms: who can authorize deal emails, calendar actions, and automated follow-ups?", "datePublished": "2026-11-20", "dateModified": "2026-11-20", "url": "https://petechpartners.com/blog-claude-microsoft-365-deal-team-approvals.php", "image": "https://petechpartners.com/attached_assets/claude-microsoft-365-actions.webp", "author": {"@type": "Person", "name": "Carl de Prado"}, "publisher": {"@type": "Organization", "name": "PE Tech Partners", "url": "https://petechpartners.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Before Claude Sends Your Next Deal Email, Decide Who Approves It", "description": "Claude’s Microsoft 365 approval changes call for a clear decision from PE and M&A firms: who can authorize deal emails, calendar actions, and automated follow-ups?", "datePublished": "2026-11-20", "dateModified": "2026-11-20", "url": "https://petechpartners.com/blog-claude-microsoft-365-deal-team-approvals.php", "image": "https://petechpartners.com/attached_assets/claude-microsoft-365-actions.webp", "author": {"@id": "https://petechpartners.com/#carl-de-prado"}, "publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/blog-enhancements.css">
 <style>
@@ -41,7 +43,7 @@ $nav_items = [
 </style>
 </head>
 <body>
-<header><div class="nav-container"><a href="index.php" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><button class="menu-toggle" type="button" aria-controls="article-nav" aria-expanded="false">Menu</button><nav id="article-nav"><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
+<header><div class="nav-container"><a href="/" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><button class="menu-toggle" type="button" aria-controls="article-nav" aria-expanded="false">Menu</button><nav id="article-nav"><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
 <section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">AI &amp; Deal Operations</span><span>November 20, 2026</span><span>6 min read</span></div><h1>Before Claude Sends Your Next Deal Email, Decide Who Approves It</h1><p>Deal Stack Brief | PE Tech Partners · By Carl de Prado</p><p class="article-intro">A faster follow-up is useful. A buyer email sent with the wrong deal context is a problem. Before December 9, give your deal team clear rules for what Claude can do on the firm’s behalf.</p><img class="hero-image" src="attached_assets/claude-microsoft-365-actions.webp" width="1200" height="630" fetchpriority="high" decoding="async" alt="A person approving email, calendar, document, and chat actions in a connected workflow"></div></section>
 <main class="article-content"><div class="container"><article aria-label="Claude Microsoft 365 approvals for PE and M&amp;A teams"><p>Imagine an associate asking Claude to follow up with the buyers who have not responded to a process update. The draft looks routine. But one recipient has dropped out, another should receive a different message, and the latest timeline is still awaiting partner approval.</p>
 <p>For a boutique M&amp;A advisor or a lean PE team, the value of AI is obvious: less time moving information between Outlook, Teams, and deal files. The business decision is just as clear: <strong>which actions can happen without someone checking the recipient, the content, and the timing?</strong></p>

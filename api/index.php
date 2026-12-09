@@ -13,6 +13,10 @@ function serve_static_file(string $path): bool
         return false;
     }
 
+    if ($path === 'blog') {
+        $path = 'blog/index.html';
+    }
+
     $allowed_exact = ['robots.txt', 'sitemap.xml', 'favicon.ico'];
     $allowed_prefixes = ['assets/', 'attached_assets/', 'deal-scorecard/', 'blog/'];
     $is_allowed = in_array($path, $allowed_exact, true);
@@ -74,9 +78,14 @@ if (serve_static_file($path)) {
     return;
 }
 
+if ($path === 'index.php') {
+    $query = $_SERVER['QUERY_STRING'] ?? '';
+    header('Location: /' . ($query !== '' ? '?' . $query : ''), true, 301);
+    return;
+}
+
 $allowed_pages = [
     '' => 'index.php',
-    'index.php' => 'index.php',
     'blogs.php' => 'blogs.php',
     'blog-claude-microsoft-365-deal-team-approvals.php' => 'blog-claude-microsoft-365-deal-team-approvals.php',
     'blog-calendar-phishing.php' => 'blog-calendar-phishing.php',

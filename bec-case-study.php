@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -36,7 +38,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/bec-case-study.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How a Deal Wire Goes Missing","description":"An example business email compromise scenario during a deal: how it unfolds day by day, the four moments it could have been stopped, and what deal teams put in place to prevent it.","url":"https://petechpartners.com/bec-case-study.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How a Deal Wire Goes Missing","description":"An example business email compromise scenario during a deal: how it unfolds day by day, the four moments it could have been stopped, and what deal teams put in place to prevent it.","url":"https://petechpartners.com/bec-case-study.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -376,9 +378,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -473,12 +475,13 @@ $nav_items = [
     <footer style="margin-top:56px">
         <div class="footer-container">
             <div>
-                <a href="index.php" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
+                <a href="/" class="footer-logo"><span class="pe">PE</span> TECH PARTNERS</a>
                 <p style="opacity: 0.8; margin-bottom: 20px;">Technology Alignment for Private Equity & M&A</p>
                 <p style="opacity: 0.6; font-size: 13px;">2125 Albany Post Rd Suite 106, Montrose NY 10548<br>Phone: 917-715-7100</p>
             </div>
             <div style="text-align: right;">
                 <div class="footer-links" style="margin-bottom: 20px;">
+                    <a href="cyber-diligence-checklist.php">Cyber Due Diligence Checklist</a>
                     <a href="terms.php">Terms of Service</a>
                     <a href="privacy.php">Privacy Policy</a>
                     <a href="contact.php">Contact</a>

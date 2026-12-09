@@ -304,10 +304,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['capture_intent']) && 
 }
 
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -729,8 +731,8 @@ $faq_schema = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
-                <div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div>
+            <a href="/" class="logo">
+                <div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
                     <div class="logo-subtitle">Strategic Solutions for PE & M&A Firms</div>
@@ -827,7 +829,7 @@ $faq_schema = [
                             <button class="capture-btn" type="submit">Get My Custom Report</button>
                             <span class="capture-msg">We tailor recommendations to your exact firepower model inputs.</span>
                         </div>
-                        <?php if (!$smtp_configured): ?>
+                        <?php if (!$smtp_configured && isset($_GET['admin']) && $_GET['admin'] === '1'): ?>
                             <div class="capture-msg" style="margin-top: 8px; font-size: 12px; color: #607487;">
                                 Admin warning: SMTP is not configured yet, so reports will render on-page only.
                             </div>

@@ -47,11 +47,13 @@ $logo_svg = "attached_assets/Home_1761834398568.png";
 
 // Navigation items
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -482,8 +484,8 @@ $year = date('Y');
 <body>
     <header>
         <nav>
-            <a href="index.php" class="logo-container">
-                <img src="<?= htmlspecialchars($logo_svg) ?>" alt="PE Tech Partners Logo" class="logo">
+            <a href="/" class="logo-container">
+                <img src="<?= htmlspecialchars($logo_svg) ?>" width="256" height="256" alt="PE Tech Partners Logo" class="logo">
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
                     <div class="logo-subtitle">STRATEGIC SOLUTIONS FOR PE & M&A FIRMS</div>
@@ -546,6 +548,7 @@ $year = date('Y');
                 <p>&copy; <?php echo date('Y'); ?> PE Tech Partners. All rights reserved.</p>
             </div>
             <div style="text-align: right;">
+                <p style="margin-bottom: 8px;"><a href="cyber-diligence-checklist.php" style="color: #87CEEB; text-decoration: none;">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-bottom: 8px;"><a href="terms.php" style="color: #87CEEB; text-decoration: none;">Terms of Service</a></p>
                 <p style="margin-bottom: 8px;"><a href="privacy.php" style="color: #87CEEB; text-decoration: none;">Privacy Policy</a></p>
                 <p><a href="schedule.php" style="color: #87CEEB; text-decoration: none;">Contact Us</a></p>

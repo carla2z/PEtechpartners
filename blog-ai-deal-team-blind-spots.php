@@ -1,10 +1,12 @@
 <?php
 $nav_items = [
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
     ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
@@ -24,9 +26,9 @@ $nav_items = [
 <meta property="og:title" content="AI Is Already in Your Deal Team. The Blind Spots Are What You Are Not Measuring.">
 <meta property="og:description" content="The practical controls PE and M&A firms need before scaling AI-powered deal sourcing.">
 <meta property="og:url" content="https://petechpartners.com/blog-ai-deal-team-blind-spots.php">
-<meta property="og:image" content="https://petechpartners.com/attached_assets/ai-deal-team-blind-spots-hero.png">
+<meta property="og:image" content="https://petechpartners.com/attached_assets/ai-deal-team-blind-spots-hero.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI Is Already in Your Deal Team. The Blind Spots Are What You Are Not Measuring.","description":"The practical controls PE and M&A firms need before scaling AI-powered deal sourcing.","datePublished":"2026-09-10","dateModified":"2026-09-10","url":"https://petechpartners.com/blog-ai-deal-team-blind-spots.php","image":"https://petechpartners.com/attached_assets/ai-deal-team-blind-spots-hero.png","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI Is Already in Your Deal Team. The Blind Spots Are What You Are Not Measuring.","description":"The practical controls PE and M&A firms need before scaling AI-powered deal sourcing.","datePublished":"2026-09-10","dateModified":"2026-09-10","url":"https://petechpartners.com/blog-ai-deal-team-blind-spots.php","image":"https://petechpartners.com/attached_assets/ai-deal-team-blind-spots-hero.webp","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/blog-enhancements.css">
 <style>
@@ -34,8 +36,8 @@ $nav_items = [
 </style>
 </head>
 <body>
-<header><div class="nav-container"><a href="index.php" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><nav><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
-<section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">AI &amp; Deal Sourcing</span><span>•</span><span>8 min read</span></div><h1>AI Is Already in Your Deal Team. The Blind Spots Are What You Are Not Measuring.</h1><p class="article-intro">AI adoption is no longer the question. The question is whether your sourcing engine is finding the right companies, protecting your reputation, and converting activity into deals.</p><img class="hero-image" src="attached_assets/ai-deal-team-blind-spots-hero.png" alt="Deal professionals comparing AI-generated company research with source records and marking a missing target"></div></section>
+<header><div class="nav-container"><a href="/" class="logo"><div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div><span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span></a><nav><?php foreach($nav_items as $item): ?><a href="<?php echo $item['href']; ?>"><?php echo $item['text']; ?></a><?php endforeach; ?></nav></div></header>
+<section class="article-hero"><div class="container"><div class="article-meta"><span class="article-category">AI &amp; Deal Sourcing</span><span>•</span><span>8 min read</span></div><h1>AI Is Already in Your Deal Team. The Blind Spots Are What You Are Not Measuring.</h1><p class="article-intro">AI adoption is no longer the question. The question is whether your sourcing engine is finding the right companies, protecting your reputation, and converting activity into deals.</p><img class="hero-image" src="attached_assets/ai-deal-team-blind-spots-hero.webp" alt="Deal professionals comparing AI-generated company research with source records and marking a missing target" width="1600" height="900"></div></section>
 <section class="article-content"><div class="container">
 <p>Nevin Raj, general manager at Grata, now part of Datasite, recently joined ACG Insights host Carolyn Vallejo to discuss where AI is working in deal sourcing and where it quietly fails. If you run a lower-middle-market fund or an M&amp;A advisory shop, the conversation is worth your time.</p>
 <p><a href="https://middlemarketgrowth.org/podcast-grata-ai-deal-sourcing-blind-spots/" target="_blank" rel="noopener">Listen to the full ACG Insights episode: Addressing AI's Deal Sourcing Blind Spots</a></p>

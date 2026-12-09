@@ -1,13 +1,15 @@
 <?php
 $nav_items = [
     
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
-    ['href' => 'schedule.php', 'text' => 'Storm the Data Room']
+    ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
 ?>
 <!DOCTYPE html>
@@ -37,7 +39,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/blog-value-leak.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Silent Value Leak in Portfolio Companies: How Inefficient Systems Cost You Millions","description":"Inefficient systems silently drain millions from portfolio companies—costs that never appear on a P&L until they destroy exit multiples. How to stop the leak.","url":"https://petechpartners.com/blog-value-leak.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Silent Value Leak in Portfolio Companies: How Inefficient Systems Cost You Millions","description":"Inefficient systems silently drain millions from portfolio companies—costs that never appear on a P&L until they destroy exit multiples. How to stop the leak.","url":"https://petechpartners.com/blog-value-leak.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -351,9 +353,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -858,6 +860,7 @@ $nav_items = [
             </div>
 
             <p>The silent value leak is only silent if you're not listening. The numbers are screaming.</p>
+            <p>Where those system gaps show up between the LOI and the exit is mapped in the <a href="risk-map.php">AI + Cybersecurity Risk Map for Deal Teams</a>.</p>
         </div>
     </div>
 
@@ -865,7 +868,7 @@ $nav_items = [
         <div class="container">
             <h2>Stop the Value Leak—Before It Costs You Millions</h2>
             <p>Our rapid assessment identifies exactly where your portfolio companies are bleeding value and quantifies the dollar impact. Get a clear roadmap to recapture $2M-$4M in annual operational efficiency within 30 days.</p>
-            <a href="index.php#offer" class="btn btn-primary">Schedule Your Value Leak Assessment</a>
+            <a href="/#offer" class="btn btn-primary">Schedule Your Value Leak Assessment</a>
         </div>
     </div>
 

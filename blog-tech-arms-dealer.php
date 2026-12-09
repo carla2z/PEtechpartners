@@ -1,13 +1,15 @@
 <?php
 $nav_items = [
     
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
-    ['href' => 'schedule.php', 'text' => 'Storm the Data Room']
+    ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
 ?>
 <!DOCTYPE html>
@@ -37,7 +39,7 @@ $nav_items = [
     <meta property="og:url" content="https://petechpartners.com/blog-tech-arms-dealer.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why Every PE Firm Needs a 'Tech Arms Dealer': The Secret Weapon for Portfolio Success","description":"Why the most successful PE firms deploy a specialized 'tech arms dealer'—on-demand technology partners who arm portfolio companies without full-time overhead.","url":"https://petechpartners.com/blog-tech-arms-dealer.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why Every PE Firm Needs a 'Tech Arms Dealer': The Secret Weapon for Portfolio Success","description":"Why the most successful PE firms deploy a specialized 'tech arms dealer'—on-demand technology partners who arm portfolio companies without full-time overhead.","url":"https://petechpartners.com/blog-tech-arms-dealer.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -351,9 +353,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -685,7 +687,7 @@ $nav_items = [
         <div class="container">
             <h2>Ready to Deploy Your Tech Arms Dealer?</h2>
             <p>Let's discuss how specialized technology partnership can transform your portfolio performance. Get a complimentary portfolio technology assessment and see where you're leaving value on the table.</p>
-            <a href="index.php#offer" class="btn btn-primary">Get Your Portfolio Assessment</a>
+            <a href="/#offer" class="btn btn-primary">Get Your Portfolio Assessment</a>
         </div>
     </div>
 

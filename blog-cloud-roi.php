@@ -25,7 +25,7 @@
     <meta property="og:url" content="https://petechpartners.com/blog-cloud-roi.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The PE Firm's Guide to Cloud Migration ROI","description":"Moving to the cloud is easy to say. Here's how PE firms can calculate true cloud migration ROI for portfolio companies—real costs, hidden benefits, and payback.","url":"https://petechpartners.com/blog-cloud-roi.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The PE Firm's Guide to Cloud Migration ROI","description":"Moving to the cloud is easy to say. Here's how PE firms can calculate true cloud migration ROI for portfolio companies—real costs, hidden benefits, and payback.","url":"https://petechpartners.com/blog-cloud-roi.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -64,18 +64,20 @@
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
-                <div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners"></div>
+            <a href="/" class="logo">
+                <div class="logo-icon"><img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256"></div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
             <nav>
-                <a href="index.php">Home</a>
-                <a href="index.php#problems">Challenges</a>
-                <a href="index.php#solutions">Solutions</a>
+                <a href="/">Home</a>
+                <a href="/#problems">Challenges</a>
+                <a href="/#solutions">Solutions</a>
+                <a href="ai-consulting-private-equity-ma-advisors-northeast.php">AI Consulting</a>
                 <a href="process.php">Our Process</a>
                 <a href="blogs.php">Blog</a>
                 <a href="tools.php">Free Tools</a>
-                <a href="schedule.php">Storm the Data Room</a>
+                <a href="ai-solutions-lab.php">AI Solutions Lab</a>
+                <a href="schedule.php">Secure a Strategic Debrief</a>
             </nav>
         </div>
     </header>

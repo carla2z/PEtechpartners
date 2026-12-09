@@ -1,13 +1,15 @@
 <?php
 $nav_items = [
     
-    ['href' => 'index.php#problems', 'text' => 'Challenges'],
-    ['href' => 'index.php#solutions', 'text' => 'Solutions'],
+    ['href' => '/#problems', 'text' => 'Challenges'],
+    ['href' => '/#solutions', 'text' => 'Solutions'],
+    ['href' => 'ai-consulting-private-equity-ma-advisors-northeast.php', 'text' => 'AI Consulting'],
     ['href' => 'process.php', 'text' => 'Our Process'],
     ['href' => 'blogs.php', 'text' => 'Blog'],
     ['href' => 'tools.php', 'text' => 'Free Tools'],
+    ['href' => 'ai-solutions-lab.php', 'text' => 'AI Solutions Lab'],
     ['href' => 'testimonials.php', 'text' => 'Testimonials'],
-    ['href' => 'schedule.php', 'text' => 'Storm the Data Room']
+    ['href' => 'schedule.php', 'text' => 'Secure a Strategic Debrief']
 ];
 ?>
 <!DOCTYPE html>
@@ -24,7 +26,7 @@ $nav_items = [
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How Private Equity Firms Can Double Deal Velocity with Better Tech Alignment - PE Tech Partners</title>
+    <title>Deal Velocity for Private Equity Firms: Better Tech Alignment</title>
     <meta name="description" content="In a hyper-competitive M&A market, speed wins. How private equity firms can double deal velocity and cut timelines in half with better tech alignment.">
     <link rel="canonical" href="https://petechpartners.com/blog-deal-velocity.php">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
@@ -32,12 +34,12 @@ $nav_items = [
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="How Private Equity Firms Can Double Deal Velocity with Better Tech Alignment">
+    <meta property="og:title" content="Deal Velocity for Private Equity Firms: Better Tech Alignment">
     <meta property="og:description" content="In a hyper-competitive M&A market, speed wins. How private equity firms can double deal velocity and cut timelines in half with better tech alignment.">
     <meta property="og:url" content="https://petechpartners.com/blog-deal-velocity.php">
     <meta property="og:image" content="https://petechpartners.com/attached_assets/Home_1761834398568.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Private Equity Firms Can Double Deal Velocity with Better Tech Alignment","description":"In a hyper-competitive M&A market, speed wins. How private equity firms can double deal velocity and cut timelines in half with better tech alignment.","url":"https://petechpartners.com/blog-deal-velocity.php","publisher":{"@type":"Organization","name":"PE Tech Partners","url":"https://petechpartners.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Private Equity Firms Can Double Deal Velocity with Better Tech Alignment","description":"In a hyper-competitive M&A market, speed wins. How private equity firms can double deal velocity and cut timelines in half with better tech alignment.","url":"https://petechpartners.com/blog-deal-velocity.php","publisher":{"@id":"https://petechpartners.com/#organization"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -351,9 +353,9 @@ $nav_items = [
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <span class="logo-text"><span class="pe">PE</span> TECH PARTNERS</span>
             </a>
@@ -721,7 +723,7 @@ $nav_items = [
         <div class="container">
             <h2>Ready to Double Your Deal Velocity?</h2>
             <p>We help PE firms build the systematic tech alignment processes that accelerate deals, compress integration timelines, and enable faster value creation. Let's discuss how to cut your deal cycle in half.</p>
-            <a href="index.php#offer" class="btn btn-primary">Get Your Tech Alignment Assessment</a>
+            <a href="/#offer" class="btn btn-primary">Get Your Tech Alignment Assessment</a>
         </div>
     </div>
 

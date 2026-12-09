@@ -394,9 +394,9 @@
 <body>
     <header>
         <div class="nav-container">
-            <a href="index.php" class="logo">
+            <a href="/" class="logo">
                 <div class="logo-icon">
-                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners">
+                    <img src="attached_assets/Home_1761834398568.png" alt="PE Tech Partners" width="256" height="256">
                 </div>
                 <div class="logo-text">
                     <div><span class="pe">PE</span> TECH PARTNERS</div>
@@ -404,11 +404,13 @@
                 </div>
             </a>
             <nav>
-                <a href="index.php#problems">Challenges</a>
-                <a href="index.php#solutions">Solutions</a>
+                <a href="/#problems">Challenges</a>
+                <a href="/#solutions">Solutions</a>
+                <a href="ai-consulting-private-equity-ma-advisors-northeast.php">AI Consulting</a>
                 <a href="process.php">Our Process</a>
                 <a href="blogs.php">Blog</a>
                 <a href="tools.php">Free Tools</a>
+                <a href="ai-solutions-lab.php">AI Solutions Lab</a>
                 <a href="testimonials.php">Testimonials</a>
                 <a href="schedule.php">Secure a Strategic Debrief</a>
             </nav>
@@ -419,11 +421,13 @@
     <div class="mobile-nav-overlay" id="navOverlay"></div>
     <div class="mobile-nav-drawer" id="navDrawer">
         <button class="mobile-nav-close" id="navClose" aria-label="Close menu">&times;</button>
-        <a href="index.php#problems">Challenges</a>
-        <a href="index.php#solutions">Solutions</a>
+        <a href="/#problems">Challenges</a>
+        <a href="/#solutions">Solutions</a>
+        <a href="ai-consulting-private-equity-ma-advisors-northeast.php">AI Consulting</a>
         <a href="process.php">Our Process</a>
         <a href="blogs.php">Blog</a>
         <a href="tools.php">Free Tools</a>
+        <a href="ai-solutions-lab.php">AI Solutions Lab</a>
         <a href="testimonials.php">Testimonials</a>
         <a href="schedule.php">Secure a Strategic Debrief</a>
     </div>
@@ -521,6 +525,7 @@
                 <p>&copy; <?php echo date('Y'); ?> PE Tech Partners. All rights reserved.</p>
             </div>
             <div style="text-align: right;">
+                <p style="margin-bottom: 8px;"><a href="cyber-diligence-checklist.php" style="color: #87CEEB; text-decoration: none;">Cyber Due Diligence Checklist</a></p>
                 <p style="margin-bottom: 8px;"><a href="terms.php" style="color: #87CEEB; text-decoration: none;">Terms of Service</a></p>
                 <p style="margin-bottom: 8px;"><a href="privacy.php" style="color: #87CEEB; text-decoration: none;">Privacy Policy</a></p>
                 <p><a href="schedule.php" style="color: #87CEEB; text-decoration: none;">Contact Us</a></p>
